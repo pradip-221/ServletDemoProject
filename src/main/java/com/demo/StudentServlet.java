@@ -24,6 +24,7 @@ public class StudentServlet extends HttpServlet{
 		String email = request.getParameter("email");
 		int age = Integer.parseInt(request.getParameter("age"));
 		
+		//start html page and print the content 
 		out.println("<html>");
 		out.println("<body>");
 		
